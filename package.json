@@ -123,7 +123,7 @@
     "esbuild": "^0.28.2",
     "jest": "^30.5.2",
     "ts-jest": "^29.4.14",
-    "typescript": "^6.0.0"
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "vscode-html-languageservice": "^5.2.0",
